@@ -1,0 +1,92 @@
+{
+  "why": [
+    {
+      "title": "Design and build together",
+      "text": "Our architects, interior designers and engineers review the same plans. A change to a window can be considered alongside the structure, the view and the furniture below it.",
+      "photo": "studio",
+      "alt": "A courtyard model and architectural plans on a walnut desk",
+      "caption": "Design review"
+    },
+    {
+      "title": "A plan for your routines",
+      "text": "Where do guests gather? Who needs a quiet place to work? We use those answers, your budget and the shape of your plot to plan the rooms.",
+      "photo": "room",
+      "alt": "A sunlit sitting room with low seating and tall windows",
+      "caption": "Space planning"
+    },
+    {
+      "title": "Materials that suit the room",
+      "text": "We compare samples in the room’s own light and talk through how each finish will wear, what it costs and how to care for it.",
+      "photo": "finishes",
+      "alt": "Oak, stone and textile samples laid over architectural drawings",
+      "caption": "Material selection"
+    },
+    {
+      "title": "Details resolved early",
+      "text": "We plan the junctions while the drawings are still on the table. That includes how a door meets timber panelling and where a light fitting sits above the dining table.",
+      "photo": "walnut",
+      "alt": "Walnut slats meeting the edge of a framed artwork",
+      "caption": "Joinery"
+    },
+    {
+      "title": "Supervision on site",
+      "text": "Our team checks the work against the agreed drawings and coordinates trades at key stages, including before plaster or tiling covers the work.",
+      "photo": "site",
+      "alt": "A site engineer comparing drawings with the building in progress",
+      "caption": "Site review"
+    },
+    {
+      "title": "Clear decisions at every stage",
+      "text": "When a change comes up, we explain the options and discuss the effect on cost and timing with you before the work moves forward.",
+      "photo": "model",
+      "alt": "A scale model showing the terrace and the rooms around it",
+      "caption": "Client review"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Initial Consultation",
+      "text": "Understanding the client’s vision, requirements, budget and project objectives."
+    },
+    {
+      "title": "Site Assessment",
+      "text": "Reviewing site conditions, dimensions, surroundings and project requirements."
+    },
+    {
+      "title": "Concept Development",
+      "text": "Developing initial architectural concepts and space planning solutions."
+    },
+    {
+      "title": "Design Development",
+      "text": "Refining layouts, elevations, materials and architectural details."
+    },
+    {
+      "title": "3D Visualization",
+      "text": "Presenting realistic visualizations to help clients understand the proposed design."
+    },
+    {
+      "title": "Technical Planning",
+      "text": "Preparing detailed architectural and engineering drawings required for execution."
+    },
+    {
+      "title": "Construction & Supervision",
+      "text": "Executing the approved design with coordinated site management and supervision."
+    },
+    {
+      "title": "Finishing & Handover",
+      "text": "Completing the finishing details, reviewing the work and handing over the project according to the agreed scope."
+    }
+  ],
+  "vision": "To become a trusted name in architecture, engineering and construction by creating innovative, functional and timeless spaces that reflect architectural excellence, quality craftsmanship and responsible construction practices.",
+  "mission": "Our mission is to deliver comprehensive architectural and construction solutions through thoughtful design, technical precision, transparent communication and professional execution.",
+  "values": [
+    "Design Excellence",
+    "Quality & Craftsmanship",
+    "Integrity & Transparency",
+    "Innovation & Creativity",
+    "Technical Precision",
+    "Client Satisfaction",
+    "Attention to Detail",
+    "Responsible Construction"
+  ]
+}
