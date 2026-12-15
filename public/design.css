@@ -124,7 +124,7 @@ section{padding-block:clamp(85px,8vw,180px)}
 .journal{background:#efece5}
 .insights img{aspect-ratio:1.24}
 .cta{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;background:#292d30;color:var(--paper);gap:4vw}
-.cta .btn{background:var(--paper);color:var(--ink)}
+.cta .btn{background:#ddc6a9;color:#202124}
 .cta svg{width:100%;color:#ddcbaa}
 .cta svg path{stroke-dasharray:2100;stroke-dashoffset:2100;transition:stroke-dashoffset 3.2s ease}
 .cta svg path:nth-child(2){stroke-dasharray:3 5}
@@ -251,8 +251,8 @@ header.compact .logo{font-size:23px}
 nav{gap:clamp(16px,2vw,46px)}
 nav a{font-size:clamp(14px,1.02vw,19px)}
 nav a:after{background:#e9d3aa;bottom:-7px}
-.booking{border:1px solid #fff9;border-radius:3px;padding:12px 20px;font-size:clamp(14px,1vw,18px);color:inherit;background:#fff1;transition:.38s}
-.booking:hover,.booking:focus-visible{background:var(--paper);color:var(--ink)}
+.booking{border:1px solid #ddc6a9;border-radius:3px;padding:12px 20px;font-size:clamp(14px,1vw,18px);color:#202124;background:#ddc6a9;transition:.38s}
+.booking:hover,.booking:focus-visible{background:#c7aa85;color:#202124}
 .compact .booking{padding-block:9px}
 .hero{height:100svh;min-height:max(650px,45vw);padding-top:clamp(82px,10svh,106px)}
 .hero:after{background:linear-gradient(180deg,#0e090654,transparent 30%),linear-gradient(90deg,#170e06b8,#1c10095a 49%,transparent 85%),linear-gradient(0deg,#120b08a1,#170c0610 48%,#20130b14)}

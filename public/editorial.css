@@ -59,8 +59,8 @@
 /* Contact and footer */
 .cta{background:#efe9de;color:var(--ink);padding-block:6vw;border:none;grid-template-columns:1.05fr 1fr}
 .cta i{color:var(--teal)}
-.cta .btn{background:var(--teal);color:#fff}
-.cta .btn:hover{background:#0a4658}
+.cta .btn{background:#ddc6a9;color:#202124}
+.cta .btn:hover{background:#c7aa85}
 .cta svg{color:#506d63}
 .studio-end{--rule:#e2e3d037;padding:0 var(--pad);background:#202124;color:#f5f1e8;font-size:clamp(15px,1.04vw,20px);border:0}
 .directory{display:grid;grid-template-columns:1.25fr .75fr 1fr 1fr;gap:3.3vw;align-items:start;padding:clamp(54px,5.2vw,110px) 0}
