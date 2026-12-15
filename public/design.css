@@ -237,16 +237,15 @@ html{scroll-behavior:auto}*{animation:none!important;transition:none!important}
 header{
  position:fixed;inset:0 0 auto;z-index:9;
  height:clamp(82px,10svh,106px);padding:0 var(--pad);
- color:#fffdf6;background:rgba(32,33,36,.52);
- -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+ color:#fffdf6;background:#202124;
  transition:height .45s,background .4s,box-shadow .4s
 }
 body.inner{padding-top:clamp(82px,10svh,106px)}
 header .logo{color:inherit;font-size:clamp(23px,1.94vw,36px);letter-spacing:.21em;line-height:1}
 header .logo small{font-size:.29em;letter-spacing:.09em;margin-top:7px}
-.home header:not(.compact):not(:has(nav.open)){background:linear-gradient(180deg,rgba(32,33,36,.52),rgba(32,33,36,.12))}
+.home header:not(.compact):not(:has(nav.open)){background:linear-gradient(#110d0b80,transparent)}
 header:after{content:"";position:absolute;inset:auto var(--pad) 0;height:1px;background:#fff5;transition:opacity .4s}
-header.compact{height:68px;background:rgba(32,33,36,.84);-webkit-backdrop-filter:blur(19px);backdrop-filter:blur(19px);box-shadow:0 6px 18px #0002}
+header.compact{height:68px;background:#202124f7;backdrop-filter:blur(19px);box-shadow:0 6px 18px #0001}
 header.compact:after{opacity:0}
 header.compact .logo{font-size:23px}
 nav{gap:clamp(16px,2vw,46px)}
