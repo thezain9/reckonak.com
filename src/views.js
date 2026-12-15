@@ -7,7 +7,7 @@ export const base=process.env.ORIGIN||'http://localhost:3000'
 export const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')
 const path=(k,d)=>'/'+k+'/'+slug(d.title)
-const nav={'/':'Home','/about':'About Us','/services':'Services','/projects':'Projects','/team':'Our Team','/insights':'Insights','/contact':'Contact Us'}
+const nav={'/':'Home','/services':'Services','/projects':'Projects','/team':'Our Team','/insights':'Insights','/contact':'Contact Us','/about':'About Us'}
 export const routes=db=>[...Object.keys(nav),'/consultation','/privacy','/terms',...['services','projects','insights'].flatMap(k=>db[k].map(d=>path(k,d)))]
 const url=id=>'/images/'+encodeURIComponent(id)+'.webp'
 const img=(id,title)=>id?`<img loading="lazy" src="${url(id)}" alt="${esc(title)}">`:''
