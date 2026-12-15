@@ -1,4 +1,6 @@
-process.env.ORIGIN ||= 'https://www.reconak.com'
+// Canonical production origin for all statically exported pages and SEO files.
+// Explicitly set this to prevent a stale Vercel ORIGIN override from generating incorrect URLs.
+process.env.ORIGIN = 'https://www.reckonak.com'
 const {page,routes}=await import('./src/views.js')
 import data from './content.json' with {type:'json'}
 import {mkdirSync,writeFileSync} from 'node:fs'
