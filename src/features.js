@@ -27,7 +27,7 @@ ${slides.map(([d,[lead,accent,verb,ending,copy]],i)=>{
 export const interiors=`<section class="interiors"><div>
 <small class="label">Interior design</small><h2>A room, <i>in detail.</i></h2>
 <p>Explore a Reckon kitchen design. Select a detail to see how lighting, cabinetry and the central island shape the space.</p>
-<div class="choices">${['Lighting','Cabinetry','Island'].map((title,i)=>`<button aria-haspopup="dialog" data-piece="${i}"><img loading="lazy" alt="" src="/images/${['kitchen-entrance','kitchen-storage','kitchen-worktop'][i]}.webp">${title}</button>`).join('')}</div>
+<div class="choices">${['Lighting','Cabinetry','Island'].map((title,i)=>`<button aria-haspopup="dialog" data-piece="${i}"><img loading="lazy" alt="" src="/images/${['kitchen-lighting','kitchen-storage','kitchen-worktop'][i]}.webp">${title}</button>`).join('')}</div>
 <a class="textlink" href="/services/interior-design">Explore interior design</a></div>
 <div class="featurePhoto"><img loading="lazy" src="/images/kitchen-island.webp" alt="Reckon White Kitchen with integrated ceiling lighting and central island">
 ${['Linear ceiling lighting','Full-height cabinetry','Sculptural island'].map((name,i)=>`<button aria-haspopup="dialog" data-piece="${i}" aria-label="${name}"></button>`).join('')}
