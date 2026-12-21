@@ -39,7 +39,6 @@ if($('#scene')){
    el.setAttribute('aria-hidden',String(i!==at))
   })
   const slide=slides[at].dataset
-  hero.classList.toggle('khaadi-feature',at===0)
   $('#number').textContent=pad(at+1)+' / '+pad(slides.length)
   $('#caption').textContent=slide.title
   $('#caption').href=slide.href
