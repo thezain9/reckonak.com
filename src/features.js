@@ -2,7 +2,7 @@ export const signature=word=>`<span class="signature"><span class="signature-wor
 export function hero(projects,path,esc){
  const slides=[
   [{title:'KHAADI FLAGSHIP OUTLET — MIRPUR, AJK',image:'khaadi-commercial',href:'/projects'},['Pakistan’s','Largest','Khaadi','Outlet.','Proudly completed in Mirpur, Azad Kashmir, from foundation to final exterior finishes, showcasing our commitment to quality construction and attention to detail.']],
-  [projects[2],['Modern','Forms.','Timeless','Character.','Thoughtful residential architecture brings proportion, material and light together to create a distinctive home.']],
+  [projects[2],['Great','Homes.','Begin with','Great Design.','We believe a great home starts with thoughtful planning. From functional spaces to distinctive architecture, we design homes that reflect your lifestyle and stand the test of time.']],
   [projects[1],['Designing','Spaces.','Building','Excellence.','From house design and interiors to structural engineering and construction, our Mirpur, AJK studio shapes spaces around your vision.']],
   [projects[0],['Thoughtful','Interiors.','Everyday','Comfort.','Discover considered layouts, refined materials and lighting that make everyday living feel effortless.']],
  ].filter(([project])=>project)
