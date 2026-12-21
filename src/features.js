@@ -4,20 +4,20 @@ export function hero(projects,path,esc){
  if(!featured.length)return ''
  const count=String(featured.length).padStart(2,'0')
  const messages=[
- ['Commercial Architecture','Pakistan’s','Largest','Khaadi','Outlet.','Proudly completed in Mirpur, Azad Kashmir, from foundation to final exterior finishes, showcasing our commitment to quality construction and attention to detail.'],
- ['Architecture / Interiors / Construction','Designing','Spaces.','Building','Excellence.','From house design and interiors to structural engineering and construction, our Mirpur, AJK studio shapes spaces around your vision.'],
- ['Interior design','Thoughtful','Interiors.','Everyday','Comfort.','Discover considered layouts, refined materials and lighting that make everyday living feel effortless.'],
- ['Contemporary architecture','Modern','Forms.','Timeless','Character.','Thoughtful residential architecture brings proportion, material and light together to create a distinctive home.']
+ ['Pakistan’s','Largest','Khaadi','Outlet.','Proudly completed in Mirpur, Azad Kashmir, from foundation to final exterior finishes, showcasing our commitment to quality construction and attention to detail.'],
+ ['Designing','Spaces.','Building','Excellence.','From house design and interiors to structural engineering and construction, our Mirpur, AJK studio shapes spaces around your vision.'],
+ ['Thoughtful','Interiors.','Everyday','Comfort.','Discover considered layouts, refined materials and lighting that make everyday living feel effortless.'],
+ ['Modern','Forms.','Timeless','Character.','Thoughtful residential architecture brings proportion, material and light together to create a distinctive home.']
  ]
- const [label,lead,accent,verb,ending,copy]=messages[0].map(esc)
+ const [lead,accent,verb,ending,copy]=messages[0].map(esc)
  return `<div class="hero" aria-label="Featured Reckon projects" data-autoplay="5000">
 <div id="scene">
 ${featured.map((d,i)=>{
- const [label,lead,accent,verb,ending,copy]=messages[i]
- return `<img class="${i?'':'current'}" src="/images/${encodeURIComponent(d.image)}.webp" alt="${esc(d.title)} – architectural showcase image" data-title="${esc(d.title)}" data-href="${d.href||path('projects',d)}" data-label="${esc(label)}" data-lead="${esc(lead)}" data-accent="${esc(accent)}" data-verb="${esc(verb)}" data-ending="${esc(ending)}" data-copy="${esc(copy)}" aria-hidden="${!!i}" ${i?'decoding="async"':'fetchpriority="high"'}>`
+ const [lead,accent,verb,ending,copy]=messages[i]
+ return `<img class="${i?'':'current'}" src="/images/${encodeURIComponent(d.image)}.webp" alt="${esc(d.title)} – architectural showcase image" data-title="${esc(d.title)}" data-href="${d.href||path('projects',d)}" data-lead="${esc(lead)}" data-accent="${esc(accent)}" data-verb="${esc(verb)}" data-ending="${esc(ending)}" data-copy="${esc(copy)}" aria-hidden="${!!i}" ${i?'decoding="async"':'fetchpriority="high"'}>`
 }).join('')}
 </div>
-<div class="heroText"><small class="label">${label}</small>
+<div class="heroText">
 <h1><span class="first"><span>${lead}</span> <i>${accent}</i></span> <span class="second"><i>${verb}</i> ${signature(ending)}</span></h1>
 <p>${copy}</p>
 <div class="actions"><a class="btn" href="#work">Explore Our Projects</a><a href="/consultation">Book a Consultation</a></div></div>
