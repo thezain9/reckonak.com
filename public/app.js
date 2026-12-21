@@ -78,7 +78,7 @@ if($('.detail')){
  const details=[
   ['Lighting','Layered lighting','kitchen-lighting','A geometric linear pendant sits above the island, with recessed ceiling lights and daylight from the window. The lighting layers help define the work and dining areas.'],
   ['Cabinetry','Clean cabinet fronts','kitchen-storage','The pale, handleless-style cabinet fronts contrast with the dark worktop. The timber-toned door adds a warm note to the restrained palette.'],
-  ['Island','Central island','kitchen-worktop','The curved white island surface creates a place to gather beside the kitchen worktop. Its dark base and rounded seating contrast with the linear cabinetry.']
+  ['Island','Central island','kitchen-island-detail','The curved white island surface creates a place to gather beside the kitchen worktop. Its dark base and rounded seating contrast with the linear cabinetry.']
  ]
  const popup=$('.detail')
  let index=0
