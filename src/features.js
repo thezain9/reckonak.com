@@ -1,15 +1,15 @@
-export const signature=`<span class="signature"><span class="signature-word">Presence.</span><svg aria-hidden="true" viewBox="0 0 430 36"><path pathLength="1" d="M6 29 Q140 -2 415 10 Q298 8 192 24" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"/></svg></span>`
+export const signature=`<span class="signature"><span class="signature-word">Reckon.</span><svg aria-hidden="true" viewBox="0 0 430 36"><path pathLength="1" d="M6 29 Q140 -2 415 10 Q298 8 192 24" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"/></svg></span>`
 export function hero(projects,path,esc){
- const featured=[{title:'Khaadi Commercial Building',image:'khaadi-commercial',href:'/projects'},projects[1],projects[0],projects[2]].filter(Boolean)
+ const featured=[{title:'KHAADI FLAGSHIP OUTLET — MIRPUR, AJK',image:'khaadi-commercial',href:'/projects'},projects[1],projects[0],projects[2]].filter(Boolean)
  if(!featured.length)return ''
  const count=String(featured.length).padStart(2,'0')
  const messages=[
- ['Commercial Architecture','Modern','Forms.','Retail','Presence.','A sculptural stone façade, sweeping glass frontage and a striking arched entrance create a memorable retail setting.'],
+ ['Commercial Architecture','Pakistan’s Largest','Khaadi Outlet.','Built by','Reckon.','Proudly completed in Mirpur, Azad Kashmir, from foundation to final exterior finishes, showcasing our commitment to quality construction and attention to detail.'],
  ['Architecture / Interiors / Construction','Designing','Spaces.','Building','Excellence.','From house design and interiors to structural engineering and construction, our Mirpur, AJK studio shapes spaces around your vision.'],
  ['Interior design','Thoughtful','Interiors.','Everyday','Comfort.','Discover considered layouts, refined materials and lighting that make everyday living feel effortless.'],
  ['Contemporary architecture','Modern','Forms.','Timeless','Character.','Thoughtful residential architecture brings proportion, material and light together to create a distinctive home.']
  ]
- return `<div class="hero" aria-label="Featured Reckon projects" data-autoplay="5000">
+ return `<div class="hero khaadi-feature" aria-label="Featured Reckon projects" data-autoplay="5000">
 <div id="scene">
 ${featured.map((d,i)=>{
  const [label,lead,accent,verb,ending,copy]=messages[i]
@@ -17,8 +17,8 @@ ${featured.map((d,i)=>{
 }).join('')}
 </div>
 <div class="heroText"><small class="label">Commercial Architecture</small>
-<h1><span class="first"><span>Modern</span> <i>Forms.</i></span> <span class="second"><i>Retail</i> ${signature}</span></h1>
-<p>A sculptural stone façade, sweeping glass frontage and a striking arched entrance create a memorable retail setting.</p>
+<h1><span class="first"><span>Pakistan’s Largest</span> <i>Khaadi Outlet.</i></span> <span class="second"><i>Built by</i> ${signature}</span></h1>
+<p>Proudly completed in Mirpur, Azad Kashmir, from foundation to final exterior finishes, showcasing our commitment to quality construction and attention to detail.</p>
 <div class="actions"><a class="btn" href="#work">Explore Our Projects</a><a href="/consultation">Book a Consultation</a></div></div>
 <div class="controls" aria-label="Featured project controls">
 <button data-slide="-1" aria-label="Previous image">←</button><button data-slide="1" aria-label="Next image">→</button>
